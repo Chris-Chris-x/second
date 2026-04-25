@@ -1,1 +1,1 @@
-print('fuck world')
+print('shit world')
